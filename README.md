@@ -1,6 +1,6 @@
 # Warehouse Ready — WebXR training
 
-A small beginner-friendly warehouse pick-and-sort drill built with A-Frame. Point at the glowing carton, pick it up, and place it in the matching color-coded bin. Complete the four-step route and restart for another round.
+A medium-level warehouse pick-and-sort drill built with A-Frame for WebXR. Every round randomizes the pick-list order and carton locations. Match the SKU and color on the in-world pick list, pick cartons in sequence, and sort each into its matching bin. Incorrect picks and bins are counted; there is no timer, so trainees can learn at a comfortable pace.
 
 ## Run it
 
@@ -8,9 +8,8 @@ Serve the repository over HTTPS (or use `localhost`) and open `index.html` in a 
 
 ## Controls
 
-- **Quest controllers:** Aim either laser at the highlighted carton or matching bin and press the trigger.
-- **Desktop:** Click the highlighted carton, then the matching bin. WASD moves and mouse-drag/look controls rotate the view.
+- **Quest controllers:** Aim either laser at the carton, matching bin, or in-world **RESET DRILL** control and press the trigger.
+- **Desktop:** Click the highlighted carton, then the matching bin. Click **Reset drill** to reshuffle the pick list and carton positions.
 - **Enter VR:** Starts the browser's immersive WebXR session.
-- **Restart drill:** Resets the route at any time.
 
-The scene uses simple primitive geometry, no real-time shadows, and a small number of untextured meshes to keep rendering lightweight for standalone headsets. A-Frame and the display font are loaded from their public CDNs.
+The scene uses simple primitive geometry, no real-time shadows, and a small number of untextured meshes to keep rendering lightweight for standalone headsets. A-Frame is loaded from its public CDN.
